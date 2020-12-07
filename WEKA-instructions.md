@@ -1,3 +1,9 @@
+### Step 0
+Install the two packages that provide classifiers not default available in WEKA.
+
+![](https://github.com/sarah-davis/LDA_sentiment_replication/blob/main/documentation/images/WEKA_packagemngr.png)
+![](https://github.com/sarah-davis/LDA_sentiment_replication/blob/main/documentation/images/WEKA_packages.PNG)
+
 ### Step 1
 Open WEKA with console, or a terminal window (if in UNIX) and start WEKA with an increased HEAP size.
 
